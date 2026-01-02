@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>SERFOR | Asistente Virtual</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(180deg, #f4f9f6, #e6f2ec);
+    color: #2e2e2e;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: auto;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+section h2 {
+    color: #1b5e20;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+section p {
+    line-height: 1.8;
+    font-size: 1.05em;
+}
+
+.image-block {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.image-block img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.5s;
+}
+
+.image-block img:hover {
+    transform: scale(1.03);
+}
+
+/* BOTÓN FLOTANTE */
+#bot-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+    z-index: 1000;
+}
+
+#bot-btn:hover {
+    transform: scale(1.1);
+}
+
+/* CHATBOT */
+#chatbot {
+    position: fixed;
+    bottom: 100px;
+    right: 25px;
+    width: 330px;
+    height: 460px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.35);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    animation: fadeUp 0.4s ease;
+    z-index: 1000;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#chat-header {
+    background: #1b5e20;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#chat-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    font-size: 0.95em;
+}
+
+.message {
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    border-radius: 15px;
+    max-width: 85%;
+}
+
+.bot {
+    background: #e8f5e9;
+    align-self: flex-start;
+}
+
+.user {
+    background: #c8e6c9;
+    align-self: flex-end;
+}
+
+#chat-input {
+    display: flex;
+    border-top: 1px solid #ddd;
+}
+
+#chat-input input {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    font-size: 1em;
+}
+
+#chat-input button {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SERFOR</h1>
+    <p>Servicio Nacional Forestal y de Fauna Silvestre del Perú</p>
+</header>
+
+<section>
+    <h2>¿Qué es el SERFOR?</h2>
+    <p>
+        El Servicio Nacional Forestal y de Fauna Silvestre (SERFOR) es el organismo técnico especializado del Estado peruano encargado de normar, supervisar y promover el uso sostenible, la conservación y la protección de los recursos forestales y de fauna silvestre del país.
+    </p>
+
+    <div class="image-block">
+        <img src="https://www.lareserva.com/sites/default/files/styles/article_image/public/field/image/peru1.jpg?itok=uF1oevSv">
+    </div>
+
+    <p>
+        El Perú es uno de los países con mayor diversidad biológica del mundo. Por ello, el rol del SERFOR es clave para garantizar que los bosques, la fauna silvestre y los ecosistemas forestales se manejen de manera responsable, equilibrando el desarrollo económico con la protección ambiental.
+    </p>
+</section>
+
+<section>
+    <h2>Historia del SERFOR</h2>
+    <p>
+        El SERFOR fue creado en el año 2013 como parte del proceso de modernización de la gestión ambiental en el Perú. Surge con la finalidad de reemplazar y fortalecer las funciones que anteriormente estaban dispersas en otras entidades del Estado.
+    </p>
+    <p>
+        Desde su creación, el SERFOR ha trabajado en la implementación de políticas forestales, la lucha contra el tráfico ilegal de madera y fauna silvestre, y el fortalecimiento de capacidades en gobiernos regionales.
+    </p>
+</section>
+
+<section>
+    <h2>Funciones principales</h2>
+    <p>
+        • Formular políticas y normas forestales.<br>
+        • Supervisar el aprovechamiento sostenible de los bosques.<br>
+        • Proteger la fauna silvestre.<br>
+        • Combatir el tráfico ilegal de especies.<br>
+        • Promover la reforestación y conservación.<br>
+        • Coordinar con gobiernos regionales y comunidades.
+    </p>
+
+    <div class="image-block">
+        <img src="https://palosantopremium.com/wp-content/uploads/2025/08/serfor-palo-santo-scaled-1.webp">
+    </div>
+</section>
+
+<section>
+    <h2>Situación actual</h2>
+    <p>
+        Actualmente, el SERFOR enfrenta desafíos como la deforestación ilegal, el comercio ilegal de especies silvestres y los efectos del cambio climático. A través de campañas de sensibilización, fiscalización y trabajo conjunto con la ciudadanía, se busca fortalecer la conservación de los recursos naturales del país.
+    </p>
+</section>
+
+<!-- BOTÓN -->
+<button id="bot-btn">🤖</button>
+
+<!-- CHATBOT -->
+<div id="chatbot">
+    <div id="chat-header">Asistente SERFOR</div>
+    <div id="chat-body">
+        <div class="message bot">
+            👋 Hola, soy el asistente virtual del SERFOR. Puedes preguntarme sobre fauna, bosques, funciones o denuncias ambientales.
+        </div>
+    </div>
+    <div id="chat-input">
+        <input type="text" id="userInput" placeholder="Escribe tu pregunta...">
+        <button onclick="sendMessage()">Enviar</button>
+    </div>
+</div>
+
+<script>
+const botBtn = document.getElementById("bot-btn");
+const chatbot = document.getElementById("chatbot");
+const chatBody = document.getElementById("chat-body");
+
+botBtn.onclick = () => {
+    chatbot.style.display = chatbot.style.display === "flex" ? "none" : "flex";
+};
+
+function sendMessage() {
+    const input = document.getElementById("userInput");
+    const text = input.value.trim();
+    if (!text) return;
+
+    addMessage(text, "user");
+    input.value = "";
+
+    setTimeout(() => {
+        botResponse(text.toLowerCase());
+    }, 600);
+}
+
+function addMessage(text, sender) {
+    const msg = document.createElement("div");
+    msg.className = "message " + sender;
+    msg.innerText = text;
+    chatBody.appendChild(msg);
+    chatBody.scrollTop = chatBody.scrollHeight;
+}
+
+function botResponse(text) {
+    let response = "Lo siento, aún estoy aprendiendo. Intenta preguntar sobre SERFOR, fauna o bosques.";
+
+    if (text.includes("serfor")) {
+        response = "El SERFOR es la entidad del Estado peruano encargada de la gestión forestal y de fauna silvestre.";
+    } 
+    else if (text.includes("fauna")) {
+        response = "La fauna silvestre incluye animales que viven libres en la naturaleza. El SERFOR protege especies como aves, mamíferos y reptiles.";
+    }
+    else if (text.includes("bosque")) {
+        response = "Los bosques peruanos son fundamentales para el clima y la biodiversidad. SERFOR promueve su manejo sostenible.";
+    }
+    else if (text.includes("denuncia")) {
+        response = "Puedes denunciar delitos ambientales a través de canales oficiales del SERFOR o autoridades regionales.";
+    }
+    else if (text.includes("funciones")) {
+        response = "El SERFOR regula, supervisa y promueve la conservación de los recursos forestales y fauna silvestre.";
+    }
+
+    addMessage(response, "bot");
+}
+</script>
+
+</body>
+</html>
